@@ -1,6 +1,6 @@
 {
   "suite": 1,
-  "published": "2026-11-07T16:23:07Z",
+  "published": "2026-11-15T00:19:39Z",
   "apps": [
     {
       "id": "nodone",
@@ -24,11 +24,11 @@
     },
     {
       "id": "tala",
-      "version": "2.0.3",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.3/NodOneTala-Setup-v2.0.3.exe",
-      "sha256": "28e4a7e7c9708cbe855c1054dd1b3f5ef982be37e1305c8398b61504a1b733bd",
-      "size": 57300795,
-      "notes": "PDF pages are given both ways, as p. 12 (PDF p. 16), and the link opens the right page. Tala can download a document it found: you approve a card, and Windows Defender checks it first. Make a Gantt schedule from a NodOne project: its tasks go with it. Reshape or merge pasted text without code (Text steps). Deep comes back on without restarting Tala; notes to Abraham go whole. Switching between Quick and Careful in a short chat no longer pays for a summary first.",
+      "version": "2.0.4",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.4/NodOneTala-Setup-v2.0.4.exe",
+      "sha256": "f52419a579e62299948dd8da44b09a3e0320c939a7cd57ee8c85a71ae9ce7814",
+      "size": 57382547,
+      "notes": "Letters keep your letterhead: its logo, text boxes, shapes and coloured bands come through in Tala's drafts. Anything of the letterhead that would hide the letter's words is moved behind them or left out, and the card says what. Keep your letter style once (\"any letter\" in Settings) and Tala follows it instead of asking each time. A blank line in a letter is kept as a blank line.",
       "app_id": "{82EA4E0F-5467-458F-AF0F-251C6D03B85F}",
       "link": [
         1,
