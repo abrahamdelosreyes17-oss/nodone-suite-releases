@@ -1,34 +1,34 @@
 {
   "suite": 1,
-  "published": "2026-11-15T16:28:41Z",
+  "published": "2026-11-18T02:47:34Z",
   "apps": [
     {
       "id": "nodone",
-      "version": "4.0.7",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.7/NodOne-Setup-v4.0.7.exe",
-      "sha256": "0fe505a35aed930e2c23b7adf2e301030a49a15a5ce79a6c65d29ae9ae0c1eb6",
-      "size": 61601765,
-      "notes": "A repeating task shows again on the day it comes round. Follow-ups show in the calendar and under Late on the dashboard. Wider forms; tidier title buttons and tab counts.",
+      "version": "4.0.8",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.8/NodOne-Setup-v4.0.8.exe",
+      "sha256": "50598cff319fb1d3fd6489c5314fab12a90b3d0501d1caf192884b03acd7bbcf",
+      "size": 61654391,
+      "notes": "ECC register: CNC and ECC types, when an ECC lapses, amendments, DENR clocks you can set, conditions to do before start-up. DENR forms start filled from the project and say which starred fields are empty; Undo of a deleted form puts every value back. Fixes from the 15 Nov walk across Billing, Meetings, Contacts, Events, Today and the Dashboard.",
       "app_id": "{9A2D7E4F-3B1C-4D8A-AE52-F0C8D1B6E923}",
       "needs_link": 1
     },
     {
       "id": "gantt",
-      "version": "2.0.4",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-gantt-releases/releases/download/v2.0.4/NodOneGantt-Setup-v2.0.4.exe",
-      "sha256": "85d8d4adc03bd96d20843b98889a901bf59895d5e0c642c9db27e9fcceb53518",
-      "size": 46918467,
-      "notes": "Updates download through antivirus programs that check secure websites.",
+      "version": "2.0.5",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-gantt-releases/releases/download/v2.0.5/NodOneGantt-Setup-v2.0.5.exe",
+      "sha256": "a3a04559edc25fce38abc2a9a197090949e594c0e24e352130f574cb7a78f069",
+      "size": 46931965,
+      "notes": "Fixes from the 15 Nov walk: search finds groups, the right-click menu fits short windows, Export uses your company name, and more. Moving tasks leaves linked tasks you did not move where they are.",
       "app_id": "{F7BEB33D-B7EC-4129-A1C2-976E9BB6EA6D}",
       "needs_link": 1
     },
     {
       "id": "tala",
-      "version": "2.0.5",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.5/NodOneTala-Setup-v2.0.5.exe",
-      "sha256": "e21a47ce1f5366a831a3bdd81ac6056a43eab4403214ffe1b1fe60a640a10039",
-      "size": 57388462,
-      "notes": "Paste two blocks (for example lyrics and their romaji) and ask Tala to merge them: she lines them up and hands back the file, no script.",
+      "version": "2.0.6",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.6/NodOneTala-Setup-v2.0.6.exe",
+      "sha256": "d9057a93f8f9e5780ee65b7f9e75d14fd570953099df1b23ec1b23c3e1480d19",
+      "size": 57397116,
+      "notes": "A new project and all its tasks come on one card: one Approve makes all of it, one Undo takes it back. Moving tasks in the schedule leaves linked tasks you did not move where they are.",
       "app_id": "{82EA4E0F-5467-458F-AF0F-251C6D03B85F}",
       "link": [
         1,
@@ -37,11 +37,11 @@
     },
     {
       "id": "tools",
-      "version": "1.0.6",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.6/NodOneTools-Setup-v1.0.6.exe",
-      "sha256": "8932e64308842cdaf74080ba79c5379db9c5b50eb4e019cef87c30c7569ce974",
-      "size": 64385614,
-      "notes": "Updates download through antivirus programs that check secure websites.",
+      "version": "1.0.7",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.7/NodOneTools-Setup-v1.0.7.exe",
+      "sha256": "f1ab84a9240fac5b744f5789f6dba93ac42fec58fc3af98d30f406bc2ea85dd9",
+      "size": 64407682,
+      "notes": "Fixes from the 15 Nov walk: Coordinates, Lot plotter, PDF tools and Home keep still while you work. Coordinates: a pasted X/Y point outside the Philippines no longer stops the whole conversion.",
       "app_id": "{1C4FAC06-D022-4770-A85C-2A7AA30EDF78}"
     },
     {
