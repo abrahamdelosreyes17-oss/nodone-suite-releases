@@ -1,6 +1,6 @@
 {
   "suite": 1,
-  "published": "2026-11-18T02:47:34Z",
+  "published": "2026-11-26T23:26:40Z",
   "apps": [
     {
       "id": "nodone",
@@ -37,11 +37,11 @@
     },
     {
       "id": "tools",
-      "version": "1.0.7",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.7/NodOneTools-Setup-v1.0.7.exe",
-      "sha256": "f1ab84a9240fac5b744f5789f6dba93ac42fec58fc3af98d30f406bc2ea85dd9",
-      "size": 64407682,
-      "notes": "Fixes from the 15 Nov walk: Coordinates, Lot plotter, PDF tools and Home keep still while you work. Coordinates: a pasted X/Y point outside the Philippines no longer stops the whole conversion.",
+      "version": "1.0.8",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.8/NodOneTools-Setup-v1.0.8.exe",
+      "sha256": "f6e9ea3031cf06ae80b5e37f84ae3d1f6531d72f7aeee1110ba7a2c905a5576c",
+      "size": 64443132,
+      "notes": "PDF: Quiz to slides. A quiz PDF with its answers highlighted becomes one 16:9 slide per question, the answer on yellow. You can change an answer before saving; your PDF is never changed. Tala can make the slides too.",
       "app_id": "{1C4FAC06-D022-4770-A85C-2A7AA30EDF78}"
     },
     {
