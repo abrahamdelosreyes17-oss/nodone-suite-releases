@@ -1,14 +1,14 @@
 {
   "suite": 1,
-  "published": "2026-11-26T23:26:40Z",
+  "published": "2026-12-08T12:07:37Z",
   "apps": [
     {
       "id": "nodone",
-      "version": "4.0.8",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.8/NodOne-Setup-v4.0.8.exe",
-      "sha256": "50598cff319fb1d3fd6489c5314fab12a90b3d0501d1caf192884b03acd7bbcf",
-      "size": 61654391,
-      "notes": "ECC register: CNC and ECC types, when an ECC lapses, amendments, DENR clocks you can set, conditions to do before start-up. DENR forms start filled from the project and say which starred fields are empty; Undo of a deleted form puts every value back. Fixes from the 15 Nov walk across Billing, Meetings, Contacts, Events, Today and the Dashboard.",
+      "version": "4.0.9",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.9/NodOne-Setup-v4.0.9.exe",
+      "sha256": "fc68cb2c1ac871f387f59cf3f4ac40e32382f9b1fb26ccb8b021f2926eef6152",
+      "size": 61654118,
+      "notes": "Communications: a message (Sent or Received) can be edited: who, date and time, and its text. Ctrl+Z puts it back. Files: double-click a file, or press Enter on it, to open it in its own app (Word, Edge and so on). Tasks: Add task offers every task that can hold a sub-subtask, so three levels can be made from the form too.",
       "app_id": "{9A2D7E4F-3B1C-4D8A-AE52-F0C8D1B6E923}",
       "needs_link": 1
     },
