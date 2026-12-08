@@ -1,6 +1,6 @@
 {
   "suite": 1,
-  "published": "2026-12-08T12:07:37Z",
+  "published": "2026-12-08T12:20:39Z",
   "apps": [
     {
       "id": "nodone",
@@ -24,11 +24,11 @@
     },
     {
       "id": "tala",
-      "version": "2.0.6",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.6/NodOneTala-Setup-v2.0.6.exe",
-      "sha256": "d9057a93f8f9e5780ee65b7f9e75d14fd570953099df1b23ec1b23c3e1480d19",
-      "size": 57397116,
-      "notes": "A new project and all its tasks come on one card: one Approve makes all of it, one Undo takes it back. Moving tasks in the schedule leaves linked tasks you did not move where they are.",
+      "version": "2.0.7",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.7/NodOneTala-Setup-v2.0.7.exe",
+      "sha256": "c360a1ae27190cf8be1354fbc8313eddcf4f0c1c688e5a7fdf992b6b6a81365e",
+      "size": 57408879,
+      "notes": "Tala can edit or delete a message in a Communications entry, on a card you approve; Undo puts it back. Ask Tala for a file and an Open button comes under her reply: one press opens it in its own app. A reply that uses a tool no longer stops as \"lost\" when the tool's details come through unreadable.",
       "app_id": "{82EA4E0F-5467-458F-AF0F-251C6D03B85F}",
       "link": [
         1,
