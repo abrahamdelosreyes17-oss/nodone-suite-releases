@@ -1,14 +1,14 @@
 {
   "suite": 1,
-  "published": "2026-12-13T14:34:09Z",
+  "published": "2026-12-13T15:07:14Z",
   "apps": [
     {
       "id": "nodone",
-      "version": "4.0.9",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.9/NodOne-Setup-v4.0.9.exe",
-      "sha256": "fc68cb2c1ac871f387f59cf3f4ac40e32382f9b1fb26ccb8b021f2926eef6152",
-      "size": 61654118,
-      "notes": "Communications: a message (Sent or Received) can be edited: who, date and time, and its text. Ctrl+Z puts it back. Files: double-click a file, or press Enter on it, to open it in its own app (Word, Edge and so on). Tasks: Add task offers every task that can hold a sub-subtask, so three levels can be made from the form too.",
+      "version": "4.1.0",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.0/NodOne-Setup-v4.1.0.exe",
+      "sha256": "453973aeefe9235da832db46be4f4c4045314061a1b8eca7b29736d6b26a43e3",
+      "size": 61692140,
+      "notes": "Profiles: keep your personal life apart from work in the same NodOne. Settings > Profiles makes a Work or Personal profile; each keeps its own projects, notes and files in its own folder, and its own backup. Your work stays exactly where it is. A personal profile is NodOne only: no permits, DENR or billing, no Tala or Gantt. Its Apps menu opens Merge lines. Open a profile and NodOne starts again in it. When a profile other than Work is open, its name is at the bottom of the sidebar. The ECC tab is now Permits: ECCs, CNCs, Permits to Operate, Discharge Permits, Chemical Control Orders and your other permits, grouped by kind. Each permit has a Kind. Your existing records got a first guess from their names; change any in Details. Edit the list of kinds in Settings > Permit kinds. Attach a project's files to a permit and open them right there, in the same preview as Files. Taking one off leaves it in Files. CMR and SMR show only for an ECC or CNC. The 5-year lapse date and extension deadline are worked out only for those. Coming up names each permit, and one click opens it. An expired Valid until shows red in the permit too.",
       "app_id": "{9A2D7E4F-3B1C-4D8A-AE52-F0C8D1B6E923}",
       "needs_link": 1
     },
@@ -24,11 +24,11 @@
     },
     {
       "id": "tala",
-      "version": "2.0.7",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.0.7/NodOneTala-Setup-v2.0.7.exe",
-      "sha256": "c360a1ae27190cf8be1354fbc8313eddcf4f0c1c688e5a7fdf992b6b6a81365e",
-      "size": 57408879,
-      "notes": "Tala can edit or delete a message in a Communications entry, on a card you approve; Undo puts it back. Ask Tala for a file and an Open button comes under her reply: one press opens it in its own app. A reply that uses a tool no longer stops as \"lost\" when the tool's details come through unreadable.",
+      "version": "2.1.0",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.1.0/NodOneTala-Setup-v2.1.0.exe",
+      "sha256": "ad1f9c7efb80a7b2119161db32c334c8442de452a13c01b4318bf184312e3387",
+      "size": 57420799,
+      "notes": "Tala talks about permits and can set a permit's kind. Tala can attach a project file to a permit or take one off, each on a card with Undo. When Tala can't find an entry or message by name, it now lists the ones it can see, so you can pick by number. Tala works with your Work profile only, and never changes files in another profile's folder.",
       "app_id": "{82EA4E0F-5467-458F-AF0F-251C6D03B85F}",
       "link": [
         1,
