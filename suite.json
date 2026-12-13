@@ -1,14 +1,14 @@
 {
   "suite": 1,
-  "published": "2026-12-13T15:07:14Z",
+  "published": "2026-12-13T17:52:48Z",
   "apps": [
     {
       "id": "nodone",
-      "version": "4.1.0",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.0/NodOne-Setup-v4.1.0.exe",
-      "sha256": "453973aeefe9235da832db46be4f4c4045314061a1b8eca7b29736d6b26a43e3",
-      "size": 61692140,
-      "notes": "Profiles: keep your personal life apart from work in the same NodOne. Settings > Profiles makes a Work or Personal profile; each keeps its own projects, notes and files in its own folder, and its own backup. Your work stays exactly where it is. A personal profile is NodOne only: no permits, DENR or billing, no Tala or Gantt. Its Apps menu opens Merge lines. Open a profile and NodOne starts again in it. When a profile other than Work is open, its name is at the bottom of the sidebar. The ECC tab is now Permits: ECCs, CNCs, Permits to Operate, Discharge Permits, Chemical Control Orders and your other permits, grouped by kind. Each permit has a Kind. Your existing records got a first guess from their names; change any in Details. Edit the list of kinds in Settings > Permit kinds. Attach a project's files to a permit and open them right there, in the same preview as Files. Taking one off leaves it in Files. CMR and SMR show only for an ECC or CNC. The 5-year lapse date and extension deadline are worked out only for those. Coming up names each permit, and one click opens it. An expired Valid until shows red in the permit too.",
+      "version": "4.1.1",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.1/NodOne-Setup-v4.1.1.exe",
+      "sha256": "949437f8fecfab7b12bb25180d16c81ca8b935c9b1c874eb18f023e32eb0b7e5",
+      "size": 61693076,
+      "notes": "A personal profile is NodOne's personal version: projects go by their names, with no number or client, and the deadline is optional. In a personal profile, Library > Document templates starts with your own Documents category instead of the work ones.",
       "app_id": "{9A2D7E4F-3B1C-4D8A-AE52-F0C8D1B6E923}",
       "needs_link": 1
     },
