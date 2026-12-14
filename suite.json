@@ -1,6 +1,6 @@
 {
   "suite": 1,
-  "published": "2026-12-14T03:32:08Z",
+  "published": "2026-12-14T13:07:52Z",
   "apps": [
     {
       "id": "nodone",
@@ -37,11 +37,11 @@
     },
     {
       "id": "tools",
-      "version": "1.0.9",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.9/NodOneTools-Setup-v1.0.9.exe",
-      "sha256": "fbfaaec7e922e27ad36ecaf90631c6509f6541534c4bd32c7dd097159fbbbb4a",
-      "size": 64450378,
-      "notes": "NodOne can open Tools straight on Merge lines (from the Apps menu of a personal profile).",
+      "version": "1.0.10",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.10/NodOneTools-Setup-v1.0.10.exe",
+      "sha256": "6f804b95106ccb683429ffc0c12afd06c5c006d6f37da595d6cf26a320f40f1c",
+      "size": 64445676,
+      "notes": "Lot plotter now sits with Coordinates in the sidebar, right after Convert. Coordinates converts pasted points on its own. Editing a single cell still asks for Convert again, with Undo change. KMZ, KML, Excel and Word are one press each and save straight away. Save as… still lets you choose the parts and the folder. Project, Prepared by, Date and Notes are behind the Details button. Lot plotter can plot a lot without a tie point and shows its outline; Name and Area on the title sit above the description. Conversions also lists your saved lots.",
       "app_id": "{1C4FAC06-D022-4770-A85C-2A7AA30EDF78}"
     },
     {
