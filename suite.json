@@ -1,14 +1,14 @@
 {
   "suite": 1,
-  "published": "2026-12-14T16:58:22Z",
+  "published": "2026-12-15T17:55:03Z",
   "apps": [
     {
       "id": "nodone",
-      "version": "4.1.3",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.3/NodOne-Setup-v4.1.3.exe",
-      "sha256": "0dc0a2f2963725904c07c09cf3b9698b9a0a0661d9d97efa09fbb57c0d3e9eec",
-      "size": 61732072,
-      "notes": "Profiles follow your Google account: a profile you made on one computer shows up in Settings > Profiles on your other computers signed in to the same account, marked \"On Google, not on this computer yet\". Open it there and its Dashboard shows, first, a button (\"Bring Home from Google\" for a profile named Home) that brings its data with the same Replace as Cloud sync (a safety copy is kept, and Put back undoes it). Settings > Profiles and Cloud sync offer the same button. Until you bring it, that profile's automatic backups wait, so an empty copy never goes over your work on Google; Cloud sync says so. A profile renamed on one computer takes the new name on the others; a profile you remove on one computer stays on the others, and stays removed here. Signing out of Google in one profile does not cancel NodOne's access at Google while another profile on this computer uses the same account. The sidebar's foot is one row again: your name and the day, then the bell, Apps and Settings.",
+      "version": "4.1.4",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.4/NodOne-Setup-v4.1.4.exe",
+      "sha256": "d8f73ec5d2c0982f72ecd94de113fa17a6aea904d4776cea67325554857a1d13",
+      "size": 61737813,
+      "notes": "A harmless notice from the window (a layout loop the browser settles by itself) is no longer sent as a problem report.",
       "app_id": "{9A2D7E4F-3B1C-4D8A-AE52-F0C8D1B6E923}",
       "needs_link": 1
     },
@@ -24,11 +24,11 @@
     },
     {
       "id": "tala",
-      "version": "2.1.0",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.1.0/NodOneTala-Setup-v2.1.0.exe",
-      "sha256": "ad1f9c7efb80a7b2119161db32c334c8442de452a13c01b4318bf184312e3387",
-      "size": 57420799,
-      "notes": "Tala talks about permits and can set a permit's kind. Tala can attach a project file to a permit or take one off, each on a card with Undo. When Tala can't find an entry or message by name, it now lists the ones it can see, so you can pick by number. Tala works with your Work profile only, and never changes files in another profile's folder.",
+      "version": "2.1.1",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tala-releases/releases/download/v2.1.1/NodOneTala-Setup-v2.1.1.exe",
+      "sha256": "47179606bc6678cb1c8b55a419ecc3c79b6ab070103947f8cc711f758a7f2f7b",
+      "size": 57423877,
+      "notes": "With no daily share set, a busy day no longer switches Tala to quick replies; only the week's or the month's limit stops her.",
       "app_id": "{82EA4E0F-5467-458F-AF0F-251C6D03B85F}",
       "link": [
         1,
