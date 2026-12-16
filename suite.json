@@ -1,6 +1,6 @@
 {
   "suite": 1,
-  "published": "2026-12-15T17:55:03Z",
+  "published": "2026-12-16T00:54:46Z",
   "apps": [
     {
       "id": "nodone",
@@ -37,11 +37,11 @@
     },
     {
       "id": "tools",
-      "version": "1.0.11",
-      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.11/NodOneTools-Setup-v1.0.11.exe",
-      "sha256": "6171f43c12dfbd80a9bdd5270f9467fc7954a8819bdc4e77d6ecf766b40efcd9",
-      "size": 64457488,
-      "notes": "Lot plotter wears Coordinates' green, and its title reads Coordinates › Lot plotter; each word takes you there. One Save as panel in Coordinates and Lot plotter, with a file name, and lots now make a Word report too. After an export, the notice offers Open, Show in folder and Undo, on every page. Edit points sits beside the results; Done takes its place while you edit. Conversions counts your lots, and a lot has the same menu as a conversion: Open, Rename, Duplicate, Show on map, Export, Delete. Plotting the same lot again offers to open (or update) the saved one instead of making a copy. Add another lot is in the ⋯ menu, carries the tie point over, and joins the lots only once the second one is plotted. The Lot map uses the same frame and buttons as the Coordinates map.",
+      "version": "1.0.12",
+      "installer": "https://github.com/abrahamdelosreyes17-oss/nodone-tools-releases/releases/download/v1.0.12/NodOneTools-Setup-v1.0.12.exe",
+      "sha256": "c6900cf24fb87f603714f717187ee2048b96047222930c638162194451f398a7",
+      "size": 64459979,
+      "notes": "PDF: every page shows as a picture in Split (in each way of splitting), Organize and Combine, with Preview and Rotate under each page. Preview opens a page large; Left and Right step through the pages, Esc or a click beside the page closes it. Split and Organize: the files they make keep the pages you turned; Ctrl+Z undoes a turn. What the split will make shows beside the Split button. Organize: Save as new PDF sits beside the zoom; switching between files keeps your turns. A PDF on its own is picked for you; Clear or taking a file off, then Undo, brings back your files, picks and turns. Many files on the strip wrap to a second row inside the card.",
       "app_id": "{1C4FAC06-D022-4770-A85C-2A7AA30EDF78}"
     },
     {
